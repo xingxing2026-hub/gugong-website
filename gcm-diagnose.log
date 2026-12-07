@@ -1,0 +1,241 @@
+﻿Diagnose log at 2026-11-26T15:08:00Z
+
+AppPath: D:\git\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: D:\git\Git\mingw64\bin\
+Version: 2.9.1+6760f0ef069c994aa2bb1d703fb374986ee82a3e
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+VSCODE_CODE_CACHE_PATH=C:\Users\liuxiaoyu\AppData\Roaming\Trae CN\CachedData\871bca3bb55e7a37af74c1eef2a9696f29aa7b26
+TOOLHOST_IPC_NAME=\\.\pipe\vscode-ipc-f1f161bc-e241-4401-ab6a-14fbd118d1ed-sock
+VSCODE_PID=23372
+VSCODE_CWD=D:\Trae CN
+OS=Windows_NT
+TMP=C:\Users\LIUXIA~1\AppData\Local\Temp
+PSModulePath=C:\Users\liuxiaoyu\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules
+PREVIEW_PROXY_ENABLED=false
+VSCODE_CRASH_REPORTER_PROCESS_TYPE=libtoolhost
+BUILTIN_SKILLS_SCENE=ide
+ProgramData=C:\ProgramData
+C_EM64T_REDIST11=C:\Program Files (x86)\Common Files\Intel\Shared Files\cpp\
+ICUBE_ENABLE_MARSCODE_NLS=1
+TOOLHOST_LOG_DIR=c:\Users\liuxiaoyu\AppData\Roaming\Trae CN\logs\20261126T224506\Modular\libtoolhost
+APPDATA=C:\Users\liuxiaoyu\AppData\Roaming
+OneDriveConsumer=C:\Users\liuxiaoyu\OneDrive
+ICUBE_PRODUCT_QUALITY=stable
+ComSpec=C:\Windows\system32\cmd.exe
+TERM_PROGRAM_VERSION=1.107.1
+PROCESSOR_REVISION=7502
+MinGw_HOME=D:\mingw64\bin
+TOOLHOST_CTX_CLI_PATH=d:\Trae CN\resources\app\modules\ai-agent\bin\ctx-cli.exe
+NUMBER_OF_PROCESSORS=16
+EFC_9964_1592913036=1
+TOOLHOST_IPC_SERVICE_NAME=toolhost
+GIT_COMMITTER_NAME=trae-solo-agent
+PAGER=more
+ICUBE_PROVIDER=Yinli
+COLORTERM=truecolor
+ICUBE_APP_VERSION=3.4.4
+SSL_CERT_FILE=C:\ProgramData\scholartools\certs\scholar.crt
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=25
+VSCODE_GIT_ASKPASS_MAIN=d:\Trae CN\resources\app\extensions\git\dist\askpass-main.js
+SystemDrive=C:
+SESSIONNAME=Console
+ICUBE_VSCODE_VERSION=1.107.1
+ICUBE_USER_DATA_DIR=c:\Users\liuxiaoyu\.trae-cn
+USERPROFILE=C:\Users\liuxiaoyu
+VM_SHARED_DATA_NAME=\Sessions\1\BaseNamedObjects\Host_Shared___aha_selftest__1872
+GIT_COMMITTER_EMAIL=solo-agent@trae.ai
+PYTHONUTF8=1
+windir=C:\Windows
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+TOOLHOST_RUNTIME_MODE=desktop
+TRAE_JWT_TOKEN_PATH=C:\Users\liuxiaoyu\.trae-cn\trae-jwt-token
+VSCODE_IPC_HOOK=\\.\pipe\78da8cde-1.107.1-main-sock
+COMPUTERNAME=LXYDDN
+CFS_TRANSPORT=ipc
+VSCODE_NLS_CONFIG={"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"D:\\Trae CN\\resources\\app\\out\\nls.zh-cn.messages.json","locale":"zh-cn","availableLanguages":{}}
+LOGONSERVER=\\LXYDDN
+HOMEDRIVE=C:
+ICUBE_RUST_LOG_LEVEL=info
+NPM_CONFIG_YES=true
+GIT_ASKPASS=d:\Trae CN\resources\app\extensions\git\dist\askpass.sh
+DEBIAN_FRONTEND=noninteractive
+ICUBE_USE_IPV6=false
+LANG=zh_CN.UTF-8
+PUBLIC=C:\Users\Public
+TOOLHOST_TRANSPORT=ipc
+ProgramW6432=C:\Program Files
+RUST_LOG=info
+PYTHONIOENCODING=utf-8
+AHA_CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_23372_WGRLFRGREMWWXMIT
+ICUBE_MANAGER_LOG_DIR=c:\Users\liuxiaoyu\AppData\Roaming\Trae CN\logs\20261126T224506\Modular
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
+ELECTRON_FORCE_IS_PACKAGED=true
+HOMEPATH=\Users\liuxiaoyu
+Path=D:/git/Git/mingw64/libexec/git-core;D:\git\Git\mingw64\bin;D:\git\Git\usr\bin;C:\Users\liuxiaoyu\bin;d:\Trae CN\resources\app\modules\ai-agent\bin;\\?\C:\Users\liuxiaoyu\.trae-cn\plugins\trae-remote-official\lark\1.0.8\bin;D:\VM\bin\;C:\Program Files (x86)\Common Files\Intel\Shared Files\cpp\bin\Intel64;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;D:\git\Git\cmd;D:\mingw64\bin;D:\weixinkaifa\寰俊web寮€鍙戣€呭伐鍏?D:\Go\bin;D:\Anaconda3;D:\Anaconda3\Library\mingw-w64\bin;D:\Anaconda3\Library\usr\bin;D:\Anaconda3\Library\bin;D:\Anaconda3\Scripts;D:\python\Scripts\;D:\python\;C:\Users\liuxiaoyu\AppData\Local\Microsoft\WindowsApps;D:\pycharm\PyCharm 2026.2.1\bin;D:\vs code\Microsoft VS Code\bin;C:\Users\liuxiaoyu\go\bin
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-f9f41af438-sock
+GIT_TERMINAL_PROMPT=0
+ICUBE_APP_ROOT=d:\Trae CN\resources\app
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+LOCALAPPDATA=C:\Users\liuxiaoyu\AppData\Local
+PyCharm=D:\pycharm\PyCharm 2026.2.1\bin
+ICUBE_ELECTRON_PATH=D:\Trae CN\Trae CN.exe
+PLINK_PROTOCOL=ssh
+ICUBE_BUILD_VERSION=2.3.93438
+CFS_TOKEN=2b9595c47b37bf112f70f5a0431259a1
+ICUBE_QUALITY=stable
+OneDrive=C:\Users\liuxiaoyu\OneDrive
+TERM_PRODUCT=TRAE
+SPK_CONFIGURE_PORT=0
+TRAE_CONFIG_CHANNEL=trae-cn-config-channel
+USERNAME=liuxiaoyu
+ICUBE_CODEMAIN_SESSION=37affa83-bfdb-48ea-9868-7f3de3efdd32
+CFS_IPC_NAME=\\.\pipe\vscode-ipc-f1f161bc-e241-4401-ab6a-14fbd118d1ed-sock
+ProgramFiles=C:\Program Files
+DriverData=C:\Windows\System32\Drivers\DriverData
+CI=true
+ProgramFiles(x86)=C:\Program Files (x86)
+TMPDIR=C:\Users\LIUXIA~1\AppData\Local\Temp
+CARGO_TERM_COLOR=always
+USERDOMAIN=LXYDDN
+CommonProgramW6432=C:\Program Files\Common Files
+GOPATH=C:\Users\liuxiaoyu\go
+TEMP=C:\Users\LIUXIA~1\AppData\Local\Temp
+GIT_EXEC_PATH=D:/git/Git/mingw64/libexec/git-core
+ALLUSERSPROFILE=C:\ProgramData
+PSExecutionPolicyPreference=Bypass
+VSCODE_GIT_ASKPASS_NODE=D:\Trae CN\Trae CN.exe
+ICUBE_MODULAR_DATA_DIR=C:\Users\liuxiaoyu\AppData\Roaming\Trae CN\ModularData
+GIT_TRACE2_PARENT_SID=57190645-d18c-4ff2-b551-01c2e9a9332c
+CommonProgramFiles=C:\Program Files\Common Files
+PROCESSOR_ARCHITECTURE=AMD64
+MSYSTEM=MINGW64
+ICUBE_MACHINE_ID=4b0e39dfa2a857f078708aa24b6ae188cab78834616bba763762972ba6e1fb3a
+USERDOMAIN_ROAMINGPROFILE=LXYDDN
+SystemRoot=C:\Windows
+TERM=dumb
+ICUBE_PROXY_HOST=127.0.0.1
+TRAE_BRAND_NAME=Trae CN
+HOME=C:\Users\liuxiaoyu
+ICUBE_BUILD_TIME=2026-10-16T05:04:49.269Z
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\liuxiaoyu\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\liuxiaoyu\AppData\Local\Temp\598f4e95b0e2c9d423910e01'... OK
+Reading from temporary file 'C:\Users\liuxiaoyu\AppData\Local\Temp\598f4e95b0e2c9d423910e01'... OK
+Deleting temporary file 'C:\Users\liuxiaoyu\AppData\Local\Temp\598f4e95b0e2c9d423910e01'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\liuxiaoyu
+UserDataDirectoryPath: C:\Users\liuxiaoyu\.gcm
+GetCurrentDirectory(): C:\Users\liuxiaoyu\Documents\Trae-CN\default\gugong-website
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com... OK
+Sending HEAD request to https://example.com... OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:62829/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.55.0.windows.5'
+Locating current repository...Git repository at 'C:/Users/liuxiaoyu/Documents/Trae-CN/default/gugong-website/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:D:/git/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:D:/git/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:D:/git/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:D:/git/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:D:/git/Git/etc/gitconfig	filter.lfs.required=true
+file:D:/git/Git/etc/gitconfig	http.sslbackend=schannel
+file:D:/git/Git/etc/gitconfig	http.sslcainfo=C:\ProgramData\scholartools\certs\scholar.crt
+file:D:/git/Git/etc/gitconfig	core.autocrlf=true
+file:D:/git/Git/etc/gitconfig	core.fscache=true
+file:D:/git/Git/etc/gitconfig	core.symlinks=false
+file:D:/git/Git/etc/gitconfig	pull.rebase=false
+file:D:/git/Git/etc/gitconfig	credential.helper=manager
+file:D:/git/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:D:/git/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/liuxiaoyu/.gitconfig	user.name=xiaoyu
+file:C:/Users/liuxiaoyu/.gitconfig	user.email=1050857055@qq.com
+file:C:/Users/liuxiaoyu/.gitconfig	credential.https://gitee.com.provider=generic
+file:C:/Users/liuxiaoyu/.gitconfig	safe.directory=*
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/xingxing2026-hub/gugong-website.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\liuxiaoyu\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\liuxiaoyu\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+

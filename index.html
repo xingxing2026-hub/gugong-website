@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>故宫博物院 · 六百年紫禁城</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%238B1A1A'/><path d='M32 12 L20 28 L24 28 L24 48 L40 48 L40 28 L44 28 Z' fill='%23FFD700'/><rect x='28' y='34' width='8' height='14' fill='%238B1A1A'/><path d='M18 28 L46 28 L46 32 L18 32 Z' fill='%23FFD700'/></svg>" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="iot_nav" id="iot_nav">
+        <div class="iot_nav_container">
+            <div class="iot_nav_logo">
+                <span class="iot_logo_icon">🏛️</span>
+                <span class="iot_logo_text">故宫博物院</span>
+            </div>
+            <ul class="iot_nav_menu">
+                <li class="iot_nav_item"><a href="#iot_services" class="iot_nav_link">资讯</a></li>
+                <li class="iot_nav_item"><a href="#iot_services" class="iot_nav_link">公告</a></li>
+                <li class="iot_nav_item"><a href="#iot_collections" class="iot_nav_link">藏品</a></li>
+                <li class="iot_nav_item"><a href="#iot_exhibitions" class="iot_nav_link">展览</a></li>
+                <li class="iot_nav_item"><a href="#iot_services" class="iot_nav_link">学术研究</a></li>
+                <li class="iot_nav_item"><a href="#" class="iot_nav_link" id="iot_quiz_trigger">🎯 知识问答</a></li>
+            </ul>
+            <div class="iot_nav_search">
+                <input type="text" class="iot_search_input" placeholder="搜索故宫文物...">
+                <button class="iot_search_clear" id="iot_search_clear" title="清空">✕</button>
+                <button class="iot_search_btn">🔍</button>
+            </div>
+            <div class="iot_nav_greeting" id="iot_nav_greeting"></div>
+            <div class="iot_hamburger" id="iot_hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="iot_hero" id="iot_hero">
+        <div class="iot_hero_bg"></div>
+        <div class="iot_hero_content">
+            <h1 class="iot_hero_title">把故宫文化带回家</h1>
+            <p class="iot_hero_subtitle">紫禁城 · 六百年</p>
+            
+            <div class="iot_hero_info">
+                <div class="iot_info_card">
+                    <div class="iot_info_label">开放入馆</div>
+                    <div class="iot_info_value">08:30</div>
+                </div>
+                <div class="iot_info_card">
+                    <div class="iot_info_label">停止入馆</div>
+                    <div class="iot_info_value">16:00</div>
+                </div>
+                <div class="iot_info_card">
+                    <div class="iot_info_label">闭馆时间</div>
+                    <div class="iot_info_value">17:00</div>
+                </div>
+            </div>
+
+            <div class="iot_hero_actions">
+                <a href="#" class="iot_btn_primary">🎫 在线订票</a>
+                <a href="tel:400-950-1925" class="iot_btn_phone">📞 400-950-1925</a>
+            </div>
+
+            <div class="iot_hero_links">
+                <a href="#" class="iot_hero_link">🗺️ 交通路线</a>
+                <a href="#" class="iot_hero_link">📋 参观须知</a>
+                <a href="#" class="iot_hero_link">📍 导览地图</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="iot_services" id="iot_services">
+        <div class="iot_container">
+            <div class="iot_services_row">
+
+                
+                <div class="iot_service_card">
+                    <div class="iot_card_header">
+                        <h3 class="iot_card_title">📢 公告</h3>
+                        <a href="#" class="iot_card_more">更多 ›</a>
+                    </div>
+                    <ul class="iot_announce_list">
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">11-08</span>
+                            <a href="#" class="iot_announce_text">关于2026年寒假开放时间调整的公告</a>
+                        </li>
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">11-05</span>
+                            <a href="#" class="iot_announce_text">故宫博物院"数字故宫"项目正式上线</a>
+                        </li>
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">11-01</span>
+                            <a href="#" class="iot_announce_text">关于加强入馆安检的通知</a>
+                        </li>
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">10-28</span>
+                            <a href="#" class="iot_announce_text">故宫文物医院开放日活动报名</a>
+                        </li>
+                    </ul>
+                </div>
+
+                
+                <div class="iot_service_card">
+                    <div class="iot_card_header">
+                        <h3 class="iot_card_title">🕐 开放信息</h3>
+                    </div>
+                    <div class="iot_open_info">
+                        <p class="iot_open_row"><strong>开放时间：</strong>旺季 08:30-17:00 / 淡季 08:30-16:30</p>
+                        <p class="iot_open_row"><strong>闭馆日：</strong>每周一（法定节假日除外）</p>
+                        <p class="iot_open_row"><strong>门票价格：</strong>60元/人（旺季） 40元/人（淡季）</p>
+                        <p class="iot_open_row"><strong>免票政策：</strong>儿童、老人、军人等凭有效证件免票</p>
+                    </div>
+                </div>
+
+                
+                <div class="iot_service_card">
+                    <div class="iot_card_header">
+                        <h3 class="iot_card_title">📚 学术研究</h3>
+                        <a href="#" class="iot_card_more">更多 ›</a>
+                    </div>
+                    <ul class="iot_announce_list">
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">2026/10/09</span>
+                            <a href="#" class="iot_announce_text">闫志：历史记忆与博物馆通史展览——故…</a>
+                        </li>
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">2026/10/09</span>
+                            <a href="#" class="iot_announce_text">吴国盛：走向科学博物馆</a>
+                        </li>
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">2026/09/14</span>
+                            <a href="#" class="iot_announce_text">张天度：多智能体协作时代的古文字科研…</a>
+                        </li>
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">2026/09/14</span>
+                            <a href="#" class="iot_announce_text">阐释与实证：谈"三交"史研究的路径与方法</a>
+                        </li>
+                        <li class="iot_announce_item">
+                            <span class="iot_announce_date">2026/09/07</span>
+                            <a href="#" class="iot_announce_text">陈彦堂：海外展览考古文物的诠释与解读</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="iot_services_row">
+                
+                <div class="iot_service_card">
+                    <div class="iot_card_header">
+                        <h3 class="iot_card_title">🚇 交通路线</h3>
+                    </div>
+                    <div class="iot_traffic_info">
+                        <p class="iot_traffic_item"><strong>地铁：</strong>1号线天安门东站 B口、天安门西站 C口</p>
+                        <p class="iot_traffic_item"><strong>公交：</strong>1路、2路、52路、82路天安门东站</p>
+                        <p class="iot_traffic_item"><strong>自驾：</strong>东华门停车场、西华门停车场</p>
+                        <div id="iot_map_placeholder" class="iot_map_placeholder">
+                            <div class="iot_map_wrap">
+                                <img
+                                    class="iot_map_static"
+                                    src="https://dapi.amap.com/maps/vt?urltype=3&lat=39.90923&lng=116.397428&zoom=15&scale=1&width=600&height=360&markers=mid,0xFF0000,A:116.397428,39.90923"
+                                    alt="故宫博物院地图位置"
+                                    loading="lazy">
+                                <a
+                                    class="iot_map_link"
+                                    href="https://uri.amap.com/marker?position=116.397428,39.90923&name=%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2&zoom=16"
+                                    target="_blank"
+                                    rel="noopener"
+                                    title="在高德地图中打开">
+                                    📍 点击在地图中查看
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="iot_service_card">
+                    <div class="iot_card_header">
+                        <h3 class="iot_card_title">🎧 讲解推荐</h3>
+                    </div>
+                    <div class="iot_guide_info">
+                        <div class="iot_guide_item">
+                            <div class="iot_guide_icon">👥</div>
+                            <div class="iot_guide_text">
+                                <h4>人工讲解</h4>
+                                <p>专业讲解员带你畅游故宫</p>
+                            </div>
+                        </div>
+                        <div class="iot_guide_item">
+                            <div class="iot_guide_icon">📱</div>
+                            <div class="iot_guide_text">
+                                <h4>语音导览</h4>
+                                <p>扫码收听多语种讲解</p>
+                            </div>
+                        </div>
+                        <div class="iot_guide_item">
+                            <div class="iot_guide_icon">🎮</div>
+                            <div class="iot_guide_text">
+                                <h4>AR 体验</h4>
+                                <p>黑科技带你穿越历史</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="iot_carousel_section" id="iot_carousel_section">
+        <div class="iot_container">
+            <h2 class="iot_section_title">✨ 精选推荐</h2>
+            <div class="iot_carousel" id="iot_carousel">
+                <div class="iot_carousel_track" id="iot_carousel_track">
+                    <div class="iot_carousel_slide" style="background-image: url('images/carousel-1.jpg');">
+                        <div class="iot_slide_overlay"></div>
+                        <div class="iot_slide_content">
+                            <span class="iot_slide_tag">特展推荐</span>
+                            <h3 class="iot_slide_title">盛世修典 · 中国历代绘画大展</h3>
+                            <p class="iot_slide_desc">汇集全国各地博物馆珍藏，一次看遍千年丹青</p>
+                        </div>
+                    </div>
+                    <div class="iot_carousel_slide" style="background-image: url('images/carousel-2.jpg');">
+                        <div class="iot_slide_overlay"></div>
+                        <div class="iot_slide_content">
+                            <span class="iot_slide_tag">数字故宫</span>
+                            <h3 class="iot_slide_title">沉浸式 VR 体验</h3>
+                            <p class="iot_slide_desc">戴上耳机，600年紫禁城触手可及</p>
+                        </div>
+                    </div>
+                    <div class="iot_carousel_slide" style="background-image: url('images/carousel-3.jpg');">
+                        <div class="iot_slide_overlay"></div>
+                        <div class="iot_slide_content">
+                            <span class="iot_slide_tag">文化活动</span>
+                            <h3 class="iot_slide_title">紫禁城六百年学术研讨会</h3>
+                            <p class="iot_slide_desc">汇聚海内外专家学者，共话故宫保护与传承</p>
+                        </div>
+                    </div>
+                    <div class="iot_carousel_slide" style="background-image: url('images/carousel-4.jpg');">
+                        <div class="iot_slide_overlay"></div>
+                        <div class="iot_slide_content">
+                            <span class="iot_slide_tag">文创上新</span>
+                            <h3 class="iot_slide_title">故宫文具 · 金榜题名系列</h3>
+                            <p class="iot_slide_desc">把宫廷美学带进现代生活</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="iot_carousel_btn iot_carousel_prev" id="iot_carousel_prev">‹</button>
+                <button class="iot_carousel_btn iot_carousel_next" id="iot_carousel_next">›</button>
+
+                <div class="iot_carousel_indicators" id="iot_carousel_indicators">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="iot_exhibitions" id="iot_exhibitions">
+        <div class="iot_container">
+            <h2 class="iot_section_title">🏛️ 展览</h2>
+            
+            <div class="iot_tab_nav" id="iot_tab_nav">
+                <button class="iot_tab_btn iot_tab_active" data-tab="permanent">常设展览</button>
+                <button class="iot_tab_btn" data-tab="temporary">临时展览</button>
+                <button class="iot_tab_btn" data-tab="digital">数字展览</button>
+            </div>
+
+            <div class="iot_tab_content">
+                <div class="iot_tab_panel iot_tab_show" id="iot_tab_permanent">
+                    <div class="iot_exhibit_grid">
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/permanent-1.jpg" alt="珍宝馆" loading="lazy">
+                            </div>
+                            <h4>珍宝馆</h4>
+                            <p>展示皇家珍藏的金银珠宝</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/permanent-2.jpg" alt="钟表馆" loading="lazy">
+                            </div>
+                            <h4>钟表馆</h4>
+                            <p>中外精美钟表荟萃</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/permanent-3.jpg" alt="书画馆" loading="lazy">
+                            </div>
+                            <h4>书画馆</h4>
+                            <p>历代名家书画精品</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/permanent-4.jpg" alt="陶瓷馆" loading="lazy">
+                            </div>
+                            <h4>陶瓷馆</h4>
+                            <p>中国陶瓷艺术通史</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="iot_tab_panel" id="iot_tab_temporary">
+                    <div class="iot_exhibit_grid">
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/temporary-1.jpg" alt="盛世修典" loading="lazy">
+                            </div>
+                            <h4>盛世修典</h4>
+                            <p>中国历代绘画大展（2026.09-2027.03）</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/temporary-2.jpg" alt="海丝之路" loading="lazy">
+                            </div>
+                            <h4>海丝之路</h4>
+                            <p>海上丝绸之路文物特展</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/temporary-3.jpg" alt="宫廷武备展" loading="lazy">
+                            </div>
+                            <h4>故宫博物院藏宫廷武备展</h4>
+                            <p>冷兵器时代的皇家记忆</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/temporary-4.jpg" alt="植物的故宫" loading="lazy">
+                            </div>
+                            <h4>植物的故宫</h4>
+                            <p>紫禁城花木与宫廷生活</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="iot_tab_panel" id="iot_tab_digital">
+                    <div class="iot_exhibit_grid">
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/digital-1.jpg" alt="VR游故宫" loading="lazy">
+                            </div>
+                            <h4>VR 游故宫</h4>
+                            <p>沉浸式虚拟游览</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/digital-2.jpg" alt="数字孪生紫禁城" loading="lazy">
+                            </div>
+                            <h4>数字孪生紫禁城</h4>
+                            <p>AI 复原六百年前的故宫</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/digital-3.jpg" alt="故宫HD" loading="lazy">
+                            </div>
+                            <h4>故宫 HD</h4>
+                            <p>超高清文物在线观赏</p>
+                        </div>
+                        <div class="iot_exhibit_card">
+                            <div class="iot_exhibit_img">
+                                <img src="images/exhibitions/digital-4.jpg" alt="我在故宫修文物" loading="lazy">
+                            </div>
+                            <h4>纪录片 · 我在故宫修文物</h4>
+                            <p>数字化呈现文物修复全过程</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="iot_collections" id="iot_collections">
+        <div class="iot_container">
+            <h2 class="iot_section_title">📚 藏品总目</h2>
+            <p class="iot_section_desc">故宫博物院共藏文物 <strong>1,862,690</strong> 件/套，欢迎探索</p>
+            
+            <div class="iot_collection_grid">
+                <div class="iot_collection_item" data-img="书画">
+                    <div class="iot_collection_img">
+                        <img src="images/collections/collection-1.jpg" alt="书画" loading="lazy">
+                    </div>
+                    <div class="iot_collection_count">70,000+</div>
+                    <div class="iot_collection_name">书画</div>
+                </div>
+                <div class="iot_collection_item" data-img="陶瓷">
+                    <div class="iot_collection_img">
+                        <img src="images/collections/collection-2.jpg" alt="陶瓷" loading="lazy">
+                    </div>
+                    <div class="iot_collection_count">350,000+</div>
+                    <div class="iot_collection_name">陶瓷</div>
+                </div>
+                <div class="iot_collection_item" data-img="玉器">
+                    <div class="iot_collection_img">
+                        <img src="images/collections/collection-3.jpg" alt="玉器" loading="lazy">
+                    </div>
+                    <div class="iot_collection_count">30,000+</div>
+                    <div class="iot_collection_name">玉器</div>
+                </div>
+                <div class="iot_collection_item" data-img="青铜器">
+                    <div class="iot_collection_img">
+                        <img src="images/collections/collection-4.jpg" alt="青铜器" loading="lazy">
+                    </div>
+                    <div class="iot_collection_count">15,000+</div>
+                    <div class="iot_collection_name">青铜器</div>
+                </div>
+                <div class="iot_collection_item" data-img="家具">
+                    <div class="iot_collection_img">
+                        <img src="images/collections/collection-5.jpg" alt="家具" loading="lazy">
+                    </div>
+                    <div class="iot_collection_count">3,000+</div>
+                    <div class="iot_collection_name">家具</div>
+                </div>
+                <div class="iot_collection_item" data-img="服饰">
+                    <div class="iot_collection_img">
+                        <img src="images/collections/collection-6.jpg" alt="服饰" loading="lazy">
+                    </div>
+                    <div class="iot_collection_count">7,000+</div>
+                    <div class="iot_collection_name">服饰</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="iot_footer">
+        <div class="iot_container">
+            <div class="iot_footer_top">
+                <div class="iot_footer_section">
+                    <h4 class="iot_footer_title">关于我们</h4>
+                    <a href="#">博物馆简介</a>
+                    <a href="#">机构设置</a>
+                    <a href="#">联系我们</a>
+                </div>
+                <div class="iot_footer_section">
+                    <h4 class="iot_footer_title">参观服务</h4>
+                    <a href="#">在线订票</a>
+                    <a href="#">开放时间</a>
+                    <a href="#">参观须知</a>
+                </div>
+                <div class="iot_footer_section">
+                    <h4 class="iot_footer_title">数字故宫</h4>
+                    <a href="#">官方网站</a>
+                    <a href="#">故宫 APP</a>
+                    <a href="#">微信小程序</a>
+                </div>
+                <div class="iot_footer_section">
+                    <h4 class="iot_footer_title">关注我们</h4>
+                    <div class="iot_social_icons">
+                        <a href="#" class="iot_social_icon" title="微博">
+                            <div class="iot_social_circle">
+                                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M512 128c-227 0-384 134.4-384 320 0 185.6 157 320 384 320s384-134.4 384-320c0-185.6-157-320-384-320z m0 576c-176.7 0-298.7-99.7-298.7-256s122-256 298.7-256 298.7 99.7 298.7 256-122 256-298.7 256z"/>
+                                    <path d="M384 448c-88.4 0-160 52.1-160 116.3 0 36.7 24.8 69.3 62.9 89.7-4.3-13.1-6.9-27.3-6.9-42.3 0-70.7 57.3-128 128-128s128 57.3 128 128c0 15-2.6 29.2-6.9 42.3 38.1-20.4 62.9-53 62.9-89.7 0-64.2-71.6-116.3-160-116.3z"/>
+                                    <circle cx="512" cy="564" r="22"/>
+                                    <circle cx="392" cy="564" r="22"/>
+                                    <circle cx="452" cy="530" r="18"/>
+                                    <path d="M704 288c24 16 40 40 40 72M736 256c40 24 64 60 64 108M768 224c56 32 88 80 88 144" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <span>微博</span>
+                        </a>
+                        <a href="#" class="iot_social_icon" title="微信">
+                            <div class="iot_social_circle">
+                                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M384 192C212.7 192 64 311.1 64 458.7c0 83.2 46.9 157.5 119.7 206.1l-29.7 89.2 108.7-54.4c33 7.1 68.3 10.9 105.3 10.9 7 0 13.9-0.2 20.8-0.6-5.1-15.8-7.8-32.5-7.8-50.1 0-117.3 99.2-213.3 221.3-213.3 10.5 0 20.8 0.7 31 1.9C595.9 258.4 498.2 192 384 192z m-133.3 213.3c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32z m266.6 0c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32z"/>
+                                    <path d="M768 469.3c-147 0-266.7 95.8-266.7 213.3 0 117.6 119.7 213.3 266.7 213.3 30.5 0 59.8-4.1 87-11.4l78.6 39.4-22.6-67.9c57.2-39 110.7-94.4 110.7-173.4 0-117.5-119.7-213.3-266.7-213.3z m-181.3 144c-14.7 0-26.7-12-26.7-26.7s12-26.7 26.7-26.7 26.7 12 26.7 26.7-12 26.7-26.7 26.7z m362.6 0c-14.7 0-26.7-12-26.7-26.7s12-26.7 26.7-26.7 26.7 12 26.7 26.7-12 26.7-26.7 26.7z"/>
+                                </svg>
+                            </div>
+                            <span>微信</span>
+                        </a>
+                        <a href="#" class="iot_social_icon" title="小程序">
+                            <div class="iot_social_circle">
+                                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M512 192c-176 0-320 117.3-320 261.3 0 144 144 261.3 320 261.3s320-117.3 320-261.3C832 309.3 688 192 512 192z m96 349.3c-32 16-64 32-128 32-64 0-96-16-128-32 0-32 32-48 64-48s64 16 96 16 64-16 96-32v64z"/>
+                                    <path d="M736 405.3c0-80-53.3-144-144-144-48 0-80 16-112 32-32-16-64-32-112-32-90.7 0-144 64-144 144 0 48 16 80 32 112 16 32 16 64 0 112-16 48-32 80-32 112 0 80 53.3 144 144 144 48 0 80-16 112-32 32 16 64 32 112 32 90.7 0 144-64 144-144 0-48-16-80-32-112-16-32-16-64 0-112 16-32 32-64 32-112z" fill="none" stroke="#fff" stroke-width="20"/>
+                                </svg>
+                            </div>
+                            <span>小程序</span>
+                        </a>
+                        <a href="#" class="iot_social_icon" title="学习强国">
+                            <div class="iot_social_circle">
+                                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M256 256h512v64H554.7c-4.3 106.7-37.3 192-96 256 21.3 21.3 58.7 42.7 106.7 53.3l-32 53.3c-53.3-10.7-96-32-128-64-32 42.7-74.7 74.7-128 96l-37.3-53.3c42.7-16 80-42.7 106.7-74.7-48-48-80-128-96-218.7H256v-64z m138.7 128c16 53.3 42.7 96 74.7 128 32-42.7 53.3-101.3 64-170.7H394.7v42.7z"/>
+                                    <path d="M661.3 512h128v64H661.3v64h128v64H661.3v128h-64V640h-128v-64h128v-64h-128v-64h128v-128h64v128h128v64h-128z"/>
+                                </svg>
+                            </div>
+                            <span>学习强国号</span>
+                        </a>
+                        <a href="#" class="iot_social_icon" title="视频号">
+                            <div class="iot_social_circle">
+                                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M426.7 256c-93.3 0-170.7 77.3-170.7 170.7 0 48 21.3 90.7 53.3 120-32 29.3-53.3 72-53.3 120 0 93.3 77.3 170.7 170.7 170.7 48 0 90.7-21.3 120-53.3 29.3 32 72 53.3 120 53.3 93.3 0 170.7-77.3 170.7-170.7 0-48-21.3-90.7-53.3-120 32-29.3 53.3-72 53.3-120 0-93.3-77.3-170.7-170.7-170.7-48 0-90.7 21.3-120 53.3-29.3-32-72-53.3-120-53.3z m0 64c32 0 61.3 10.7 85.3 29.3C485.3 304 528 277.3 576 277.3c58.7 0 106.7 48 106.7 106.7 0 32-10.7 61.3-29.3 85.3 18.7 24 29.3 53.3 29.3 85.3 0 58.7-48 106.7-106.7 106.7-32 0-61.3-10.7-85.3-29.3-24 18.7-53.3 29.3-85.3 29.3-58.7 0-106.7-48-106.7-106.7 0-32 10.7-61.3 29.3-85.3-18.7-24-29.3-53.3-29.3-85.3 0-58.7 48-106.7 106.7-106.7z"/>
+                                    <circle cx="512" cy="512" r="85.3"/>
+                                </svg>
+                            </div>
+                            <span>视频号</span>
+                        </a>
+                        <a href="#" class="iot_social_icon" title="抖音">
+                            <div class="iot_social_circle">
+                                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M682.7 128v448c0 94.1-76.6 170.7-170.7 170.7-94.1 0-170.7-76.6-170.7-170.7s76.6-170.7 170.7-170.7c11.6 0 22.9 1.2 33.9 3.4V341.3c-11.2-1.1-22.5-1.7-33.9-1.7-141.4 0-256 114.6-256 256s114.6 256 256 256 256-114.6 256-256V375.5c42.7 20.8 85.3 51.2 128 91.3V341.3c-42.7-35.2-85.3-65.6-128-91.3z"/>
+                                    <circle cx="512" cy="576" r="53.3"/>
+                                </svg>
+                            </div>
+                            <span>抖音号</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="iot_footer_mid">
+                <div class="iot_visit_count">
+                    <span class="iot_visit_label">网站访问量</span>
+                    <span class="iot_visit_num" id="iot_visit_num">12,345,678</span>
+                </div>
+            </div>
+
+            <div class="iot_footer_bottom">
+                <p>维护单位：故宫博物院数字与信息部 | 邮箱：digital@dpm.org.cn</p>
+                <p>© 2026 故宫博物院 版权所有 | ICP 备 XXXXXXXX 号</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <aside class="iot_elevator" id="iot_elevator">
+        <a href="#iot_hero" class="iot_elevator_item iot_elevator_top" data-target="iot_hero">
+            <span class="iot_elevator_icon">🏠</span>
+            <span class="iot_elevator_label">首屏</span>
+        </a>
+        <a href="#iot_services" class="iot_elevator_item" data-target="iot_services">
+            <span class="iot_elevator_icon">🎫</span>
+            <span class="iot_elevator_label">参观</span>
+        </a>
+        <a href="#iot_carousel_section" class="iot_elevator_item" data-target="iot_carousel_section">
+            <span class="iot_elevator_icon">✨</span>
+            <span class="iot_elevator_label">精彩推荐</span>
+        </a>
+        <a href="#iot_exhibitions" class="iot_elevator_item" data-target="iot_exhibitions">
+            <span class="iot_elevator_icon">🏛️</span>
+            <span class="iot_elevator_label">展览</span>
+        </a>
+        <a href="#iot_collections" class="iot_elevator_item" data-target="iot_collections">
+            <span class="iot_elevator_icon">📚</span>
+            <span class="iot_elevator_label">藏品</span>
+        </a>
+        <a href="#iot_hero" class="iot_elevator_item iot_elevator_backtop" id="iot_back_top">
+            <span class="iot_elevator_icon">⬆️</span>
+            <span class="iot_elevator_label">回顶部</span>
+        </a>
+    </aside>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

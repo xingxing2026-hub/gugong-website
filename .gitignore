@@ -1,0 +1,22 @@
+# Trae IDE 缓存
+.trae-html-share-packages/
+.trae/
+
+# 系统临时文件
+Thumbs.db
+.DS_Store
+
+# 编辑器缓存
+.vscode/
+.idea/
+
+# Node 相关（如果以后用）
+node_modules/
+
+# 文档输出（不影响网站）
+gen_doc.py
+项目技术文档.md
+故宫博物院网站_完整代码讲解.docx
+gcm-diagnose.log
+screenshots/
+index.html.zip
